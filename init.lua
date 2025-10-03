@@ -5,8 +5,9 @@ vim.cmd("set shiftwidth=2")
 vim.g.mapleader = " "
 vim.cmd("set relativenumber")
 vim.cmd("set number")
+vim.cmd("set clipboard=unnamedplus")
 vim.cmd("set cursorline")
-
+vim.api.nvim_set_keymap('n','tl','bnext',{noremap = true, silent = true})
 
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
 if not vim.loop.fs_stat(lazypath) then
