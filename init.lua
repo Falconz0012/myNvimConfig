@@ -24,5 +24,3 @@ vim.opt.rtp:prepend(lazypath)
 
 
 require("lazy").setup("plugins")
--- Lua initialization file
-vim.cmd [[colorscheme moonfly]]
